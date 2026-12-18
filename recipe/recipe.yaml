@@ -37,6 +37,9 @@ requirements:
 tests:
   - python:
       imports: jupyverse_api
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
   - requirements:
       run:
         - python ${{ python_min }}.*
